@@ -1,0 +1,10 @@
+{
+  "description": "Explore water tank overflow prevention solutions, compare Water Saver controllers, and contact the Kanpur team for product enquiries, installation, and support.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
